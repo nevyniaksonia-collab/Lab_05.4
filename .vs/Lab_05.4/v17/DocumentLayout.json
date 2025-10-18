@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{41A512FE-D984-C6AA-CD2E-543C3F48F430}|UnitTest5\\UnitTest5.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\UnitTest5\\UnitTest5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{41A512FE-D984-C6AA-CD2E-543C3F48F430}|UnitTest5\\UnitTest5.vcxproj|solutionrelative:UnitTest5\\UnitTest5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7C9F04CF-70F8-4648-B2A5-6CA528943938}|Lab_05.4\\Lab_05.4.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\Lab_05.4\\Lab_05.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{7C9F04CF-70F8-4648-B2A5-6CA528943938}|Lab_05.4\\Lab_05.4.vcxproj|solutionrelative:Lab_05.4\\Lab_05.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest5.cpp",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\UnitTest5\\UnitTest5.cpp",
+              "RelativeDocumentMoniker": "UnitTest5\\UnitTest5.cpp",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\UnitTest5\\UnitTest5.cpp",
+              "RelativeToolTip": "UnitTest5\\UnitTest5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T19:06:38.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Lab_05.4.cpp",
               "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\Lab_05.4\\Lab_05.4.cpp",
               "RelativeDocumentMoniker": "Lab_05.4\\Lab_05.4.cpp",
               "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab_05.4\\Lab_05.4\\Lab_05.4.cpp",
               "RelativeToolTip": "Lab_05.4\\Lab_05.4.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwEAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-18T18:04:36.913Z",
               "EditorCaption": ""
